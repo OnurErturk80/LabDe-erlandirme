@@ -1,12 +1,12 @@
 ---
 name: eshre-embriyoloji-degerlendirme
-description: Use when answering questions about embryo, oocyte or blastocyst grading criteria (Gardner sistemi, fragmantasyon, ICM/TE, PN skorlama), comparing or benchmarking ART/IVF laboratory KPIs (cryopreservation competency/benchmark categories — this skill holds no confirmed numeric values; they must be fetched from the primary source, Vienna consensus lab performance indicators), when a request asks to cite ESHRE/Alpha consensus reports (Istanbul 2011/2025, cryopreservation KPI 2012, Vienna lab KPI 2017, ESHRE Atlas) with correct bibliographic attribution, or when an embryo/oocyte photo is given alongside a short code (a bare day number, "çözme" + day + score, "et", "3-5", "pn", or an uncoded oocyte photo) asking for visual grading, a transfer/freeze or ICSI recommendation, or a fertilization/PN check.
+description: Use when answering questions about embryo, oocyte or blastocyst grading criteria (Gardner sistemi, fragmantasyon, ICM/TE, PN skorlama), comparing or benchmarking ART/IVF laboratory KPIs (cryopreservation competency/benchmark categories — this skill holds no confirmed numeric values; they must be fetched from the primary source, Vienna consensus lab performance indicators), when a request asks to cite ESHRE/Alpha consensus reports (Istanbul 2011/2025, cryopreservation KPI 2012, Vienna lab KPI 2017, ESHRE Atlas) with correct bibliographic attribution, or when an embryo/oocyte photo is given alongside a short code (a bare day number, "çözme" + day + score, "et", "3-5", "pn", or an uncoded oocyte photo) asking for visual grading, a transfer/freeze or ICSI recommendation, a continue-to-Day-5 recommendation, or a fertilization/PN check.
 ---
 
 # ESHRE Embriyoloji / Laboratuvar Değerlendirme Konsensusları
 
 Bu skill, embriyoloji/IVF laboratuvarı değerlendirme ve derecelendirme konularında ESHRE/Alpha
-konsensus raporlarına dayalı, atıflı yanıt vermek için üç referans dosyası sağlar. Skill'in
+konsensus raporlarına dayalı, atıflı yanıt vermek için dört referans dosyası sağlar. Skill'in
 kendisi bir karar kuralı değil, bir **kaynak rehberidir**: hangi dosyanın hangi soruyu
 yanıtladığını gösterir ve atıf verirken uyulması gereken iki güvenlik kuralını hatırlatır.
 
@@ -32,12 +32,22 @@ bakın. Özetle:
 
 ## Fotoğraf + kısa kod
 
-Bir embriyo/oosit fotoğrafının yanına kısa bir kod yazıldığında (ör. `5`, `çözme 5 4AA`, `5 et`,
-`3-5`, `pn`, veya kodsuz bir oosit fotosu), tam davranış tanımı için
-`references/foto-degerlendirme-protokolu.md` dosyasına bakın. Bu dosyadaki üretilen her
-transfer/dondurma/ICSI/devam önerisi, protokol dosyasında tanımlanan zorunlu karar-destek
-uyarısını taşır ve bu değerlendirmenin bir tanı cihazı değil, genel görsel analiz olduğunu
-hatırlatır.
+Bir embriyo/oosit fotoğrafının yanına kısa bir kod yazıldığında, tam davranış tanımı için
+`references/foto-degerlendirme-protokolu.md` dosyasına bakın:
+
+| Kod | Anlamı |
+|---|---|
+| `<gün>` (ör. `5`) | O günün kriterleriyle skorla (öneri yok) |
+| `çözme <gün> <skor>` (1 foto) | Çözme/warming sonrası değerlendirme |
+| `çözme <gün> <skor>` (2 foto) | Çözme hemen sonrası + 1-2 saat sonrası karşılaştırması |
+| `<gün> et` | Skor + transfer/dondurma morfolojik uygunluk önerisi |
+| `3-5` | Day-3 skoru + Day-5'e devam kararı önerisi |
+| Oosit fotosu (kodsuz) | Kalite değerlendirmesi + ICSI önerisi |
+| `pn` | Fertilizasyon/PN durumu (öneri yok) |
+
+Bu protokole göre üretilen her transfer/dondurma/ICSI/devam önerisi, protokol dosyasında
+tanımlanan zorunlu karar-destek uyarısını birebir taşır ve bu değerlendirmenin bir tanı cihazı
+değil, genel görsel analiz olduğunu hatırlatır.
 
 ## Uyulması zorunlu iki kural
 

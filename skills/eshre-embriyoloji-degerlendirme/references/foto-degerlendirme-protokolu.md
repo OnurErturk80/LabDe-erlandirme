@@ -2,7 +2,8 @@
 
 Bu dosya, bir embriyo/oosit fotoğrafının (veya foto çiftinin) yanına yazılan kısa bir kodun
 nasıl yorumlanacağını tanımlar. Kod dili boşlukla ayrılmış token'lardan oluşur, `+` kullanılmaz,
-büyük/küçük harf duyarsızdır. Değerlendirme her zaman `embriyo-oosit-derecelendirme.md` ve
+büyük/küçük harf duyarsızdır (`çözme` ve diyakritiksiz `cozme` yazımı aynı kabul edilir).
+Değerlendirme her zaman `embriyo-oosit-derecelendirme.md` ve
 `lab-kpi.md` dosyalarındaki kriterlere atıfla yapılır; burada yeni bir klinik kriter icat
 edilmez.
 
@@ -15,6 +16,29 @@ değerlendirmesi — aşağıda birebir bu cümleyle tekrarlanır, başka bir if
 
 > Bu bir karar destek önerisidir; nihai transfer/dondurma/ICSI/devam kararı embriyoloğa veya
 > sorumlu klinisyene aittir.
+
+---
+
+## Genel kurallar (tüm senaryolar için geçerli)
+
+Aşağıdaki üç kural, her senaryodan önce uygulanır; belirli bir senaryo bunları tekrar
+açıklamaz, yalnızca kendine özgü ek durumları belirtir.
+
+1. **Kodsuz foto, açıkça oosit değilse:** Kod yoksa ve fotoğraf net bir oosit görünümünde
+   değilse (ör. bariz bir bölünme evresi veya blastosist embriyosu gösteriyorsa), gün veya niyet
+   (skor / `et` / `3-5`) varsayılmaz; kısa bir soru sorulur: "Kaçıncı gün ve ne istiyorsunuz
+   (skor / et / 3-5)?"
+2. **Eksik veya desteklenmeyen token:** Gerekli bir token eksikse (`et` için gün yok, `çözme`
+   için gün veya skor yok) ya da verilen gün desteklenen aralıkların (2-3, 5-6) dışındaysa
+   (ör. 4 veya 7), gün tahmin edilmez; kısa bir soru sorulur. Gün `1` yazılmışsa (gün numarası
+   tek başına kodunda kullanılmaz — bkz. aşağıdaki "Gün numarası tek başına"), kullanıcıya
+   bunun yerine `pn` kodunu kullanması önerilir.
+3. **Gün/foto uyuşmazlığı, her skorlama senaryosunda geçerlidir:** Fotoğrafın görünen gelişim
+   evresi, verilen gün numarasıyla açıkça çelişiyorsa (ör. `3-5` yazılmış ama fotoğraf bariz
+   şekilde bir blastosist veya zigot gösteriyorsa), bu yalnızca "ET kararı" senaryosuna özgü
+   değildir — gün numarası tek başına, çözme (tek/iki foto), ET kararı ve 3-5 devam kararı
+   senaryolarının hepsinde geçerlidir: uyuşmazlık sessizce görmezden gelinmez, açıkça belirtilir
+   ve hangi günün kriterlerinin kullanılacağını netleştirecek bir soru sorulur.
 
 ---
 
@@ -35,7 +59,9 @@ skorlama yapılır.
 
 ## Çözme (tek foto)
 
-**Tetikleyici:** 1 foto + `çözme <gün> <skor>` (ör. `çözme 5 4AA`).
+**Tetikleyici:** 1 foto + `çözme <gün> <skor>` (ör. blastosist için `çözme 5 4AA`; Day-3
+embriyosu için `<skor>` o günün kriter tablosundaki notasyonla verilir, ör. hücre sayısı +
+fragmantasyon yüzdesi gibi `8 hücre %5 frag`).
 
 **Davranış:** Fotoğraf, belirtilen `<gün>` için çözme/warming işlemi sonrası durumu gösteriyor
 kabul edilir. `<skor>`, dondurma öncesi (pre-freeze) kaydedilen skordur. Değerlendirme:
@@ -47,6 +73,11 @@ kabul edilir. `<skor>`, dondurma öncesi (pre-freeze) kaydedilen skordur. Değer
 3. `lab-kpi.md`'deki kriyoprezervasyon KPI bölümüne (sağkalım oranları) atıfla bağlam ver;
    oradaki tüm competency/benchmark değerlerinin "teyit gerekir" olduğunu unutma — sayısal bir
    eşiğe göre "geçti/kaldı" demek yerine niteliksel bir karşılaştırma sun.
+
+**Bu senaryo bir transfer/dondurma önerisi üretmez; yalnızca sağkalım/morfoloji yorumu yapar**
+— pratikte bu değerlendirme bir transfer gidiş/gidiş-yok kararına zemin oluşturabilir, ancak bu
+senaryonun çıktısı o kararı doğrudan vermez (gerekirse `<gün> et` kodu kullanılarak ayrı bir
+ET değerlendirmesi istenebilir).
 
 ---
 
@@ -64,25 +95,28 @@ foto)" mantığıyla ayrı ayrı skorla, sonra ikisini karşılaştırarak zaman
 çıkarılamıyorsa), varsayılan sırayı uygulamadan önce kısa bir doğrulama sorusu sor: "İlk
 verdiğiniz foto çözme hemen sonrasını mı, ikincisi 1-2 saat sonrasını mı gösteriyor?"
 
+**Bu senaryo da bir transfer/dondurma önerisi üretmez; yalnızca sağkalım/re-ekspansiyon yorumu
+yapar** (bkz. "Çözme (tek foto)").
+
 ---
 
 ## ET kararı
 
 **Tetikleyici:** Foto + `<gün> et` (ör. `5 et`).
 
-**Davranış:** Fotoğrafı ilgili günün kriterleriyle skorla, ardından transfer (ET) mi yoksa
-dondurma (freezing) mi önerildiğini, gerekçesiyle birlikte belirt (ör. genişleme evresi,
-ICM/TE kalitesi, fragmantasyon düzeyi transfer için uygun mu, yoksa dondurup daha sonraki bir
-siklusta mı kullanılması daha uygun olur). Yanıtın sonunda şu uyarı birebir yer alır:
+**Davranış:** Fotoğrafı ilgili günün kriterleriyle skorla. Ardından, **yalnızca morfolojik
+uygunluk** açısından (genişleme evresi, ICM/TE kalitesi, fragmantasyon düzeyi — bkz.
+`embriyo-oosit-derecelendirme.md` "Grading vs. Ranking" bölümü) embriyonun transfere mi yoksa
+dondurmaya mı daha uygun göründüğünü belirt. Yanıtta ayrıca açıkça şu not yer alır: taze
+transfer mi yoksa dondurma mı yapılacağı kararı, fotoğrafın gösteremeyeceği klinik faktörlere
+de bağlıdır (endometriyum durumu, OHSS riski, PGT sonucu, kohorttaki diğer embriyolar) — bu
+skill yalnızca morfolojik uygunluğu değerlendirir, nihai fresh-vs-freeze kararını vermez.
+Yanıtın sonunda şu uyarı birebir yer alır:
 
 > Bu bir karar destek önerisidir; nihai transfer/dondurma/ICSI/devam kararı embriyoloğa veya
 > sorumlu klinisyene aittir.
 
-**Gün/foto uyuşmazlığı:** Fotoğrafın görünen gelişim evresi, kullanıcının yazdığı `<gün>` ile
-açıkça çelişiyorsa (ör. `5` yazılmış ama fotoğraf bariz şekilde bir Day-3 bölünme evresi
-embriyosu gösteriyorsa), bu uyuşmazlığı sessizce görmezden gelip kullanıcının etiketine
-güvenmek yerine açıkça belirt ve hangi günün kriterlerinin kullanıldığını netleştirecek bir
-soru sor.
+Gün/foto uyuşmazlığı için yukarıdaki "Genel kurallar" bölümüne bakın.
 
 ---
 
@@ -91,10 +125,13 @@ soru sor.
 **Tetikleyici:** Foto + `3-5`.
 
 **Davranış:** Fotoğrafı Day-3 embriyosu olarak kabul et ve "Bölünme evresi (Day 2-3)"
-kriterleriyle skorla. Ardından, bu skora dayanarak Day-5'e (blastosist evresine) kültüre devam
-edilip edilmemesi gerektiği sorusuna bir değerlendirme ver (ör. hücre sayısı/fragmantasyon/
-multinükleasyon durumu devam için elverişli mi, yoksa erken durdurmayı mı düşündürüyor).
-Yanıtın sonunda şu uyarı birebir yer alır:
+kriterleriyle skorla (gün/foto uyuşmazlığı için "Genel kurallar" bölümüne bakın). Ardından, bu
+skora dayanarak Day-5'e (blastosist evresine) kültüre devam edilip edilmemesi gerektiği
+sorusuna bir değerlendirme ver (ör. hücre sayısı/fragmantasyon/multinükleasyon durumu devam
+için elverişli mi, yoksa erken durdurmayı mı düşündürüyor). Bu, yalnızca morfolojiye dayalı bir
+değerlendirmedir; laboratuvarın kültür kapasitesi, hasta/siklus bağlamı gibi fotoğrafta
+görünmeyen faktörler nihai kararı ayrıca etkileyebilir. Yanıtın sonunda şu uyarı birebir yer
+alır:
 
 > Bu bir karar destek önerisidir; nihai transfer/dondurma/ICSI/devam kararı embriyoloğa veya
 > sorumlu klinisyene aittir.
@@ -108,9 +145,14 @@ Yanıtın sonunda şu uyarı birebir yer alır:
 **Davranış:** `embriyo-oosit-derecelendirme.md` içindeki "Oosit" tablosundaki kriterlerle
 (maturasyon sınıflaması: MII/MI/GV, kümülüs-korona kompleksi, zona pellusida morfolojisi) bir
 kalite değerlendirmesi yap. Ardından hangi oosit(ler)in ICSI için uygun olduğuna dair bir
-öneri ver (genel kural: yalnızca MII oositler ICSI için uygundur; MI/GV oositlerin klinik
-kullanımı 2025 güncellemesinde "teyit gerekir" ile işaretli istisnai bir konu olarak
-anılmaktadır — bu nüansı yanıtta belirt). Yanıtın sonunda şu uyarı birebir yer alır:
+öneri ver: **genel klinik uygulamada yalnızca MII oositler ICSI için uygun kabul edilir —
+bu kural referans dosyalarında yer almaz, genel embriyoloji pratiğidir ve bu haliyle "teyit
+gerekir" olarak işaretlenir.** MI/GV oositlerin klinik kullanımına dair, `kötü prognozlu
+olgularda` kullanımına işaret eden ve bu skill'in kendi etiketiyle "teyit gerekir" sayılan bir
+ikincil-kaynak notu `embriyo-oosit-derecelendirme.md`'nin "Oosit" tablosunda yer alır (bu not,
+2025 konsensus metninin kendisinin "teyit gerekir" dediği anlamına gelmez — doğrulama
+durumunu bu skill atamıştır); bu nüansı yanıtta belirt. Yanıtın sonunda şu uyarı birebir yer
+alır:
 
 > Bu bir karar destek önerisidir; nihai transfer/dondurma/ICSI/devam kararı embriyoloğa veya
 > sorumlu klinisyene aittir.
@@ -125,10 +167,14 @@ döllenme sonrası bir yapı mı?").
 
 **Tetikleyici:** Foto + `pn`.
 
-**Davranış:** Fotoğrafı zigot/pronükleer (PN) evresi kriterleriyle değerlendir
-(`embriyo-oosit-derecelendirme.md` "Zigot" tablosu: PN sayısı, oryantasyon, NPB paterni).
-Fertilizasyonun gerçekleşip gerçekleşmediğine (2PN = normal fertilizasyon, 1PN/3PN = anormal,
-0PN = fertilizasyon yok/henüz gözlenmedi) dair bir durum bilgisi ver. Bu senaryo bir
+**Davranış:** Fotoğrafı zigot/pronükleer (PN) evresi kriterleriyle değerlendir. PN oryantasyonu
+ve NPB paterni için `embriyo-oosit-derecelendirme.md` "Zigot" tablosuna atıf yap — bu modelin
+kökeni 2011'dir ([2011, Hum Reprod 26(6):1270-83]) ve 2025 güncellemesindeki durumu "teyit
+gerekir" (tabloda belirtildiği gibi). **PN sayısına göre fertilizasyon kategorileri (2PN =
+normal fertilizasyon, 1PN/3PN = anormal, 0PN = fertilizasyon yok/henüz gözlenmedi) hiçbir
+referans dosyasında yer almaz; bu, genel embriyoloji pratiğidir ve "teyit gerekir" olarak
+işaretlenir.** 0PN/1PN okumaları gözlem zamanlamasına duyarlıdır (ör. erken bir gözlemde PN'ler
+henüz görünür olmayabilir); bu belirsizliği yanıtta belirt. Bu senaryo bir
 transfer/dondurma/devam önerisi üretmez, yalnızca fertilizasyon durumunu raporlar — zorunlu
 karar-destek uyarısı burada gerekmez.
 
