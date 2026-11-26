@@ -1,6 +1,6 @@
 ---
 name: eshre-embriyoloji-degerlendirme
-description: Use when answering questions about embryo, oocyte or blastocyst grading criteria (Gardner sistemi, fragmantasyon, ICM/TE, PN skorlama), comparing or benchmarking ART/IVF laboratory KPIs (cryopreservation competency/benchmark values, Vienna consensus lab performance indicators), or when a request asks to cite ESHRE/Alpha consensus reports (Istanbul 2011/2025, cryopreservation KPI 2012, Vienna lab KPI 2017, ESHRE Atlas) with correct bibliographic attribution.
+description: Use when answering questions about embryo, oocyte or blastocyst grading criteria (Gardner sistemi, fragmantasyon, ICM/TE, PN skorlama), comparing or benchmarking ART/IVF laboratory KPIs (cryopreservation competency/benchmark categories — this skill holds no confirmed numeric values; they must be fetched from the primary source, Vienna consensus lab performance indicators), or when a request asks to cite ESHRE/Alpha consensus reports (Istanbul 2011/2025, cryopreservation KPI 2012, Vienna lab KPI 2017, ESHRE Atlas) with correct bibliographic attribution.
 ---
 
 # ESHRE Embriyoloji / Laboratuvar Değerlendirme Konsensusları
@@ -37,9 +37,22 @@ bakın. Özetle:
 2. **ESHRE Atlas telifli içeriktir.** Atlas'tan asla içerik alıntılamayın veya yeniden
    üretmeyin; yalnızca atlas.eshre.eu bağlantısı verin.
 
-## Tam orijinal metin gerektiğinde
+## Birincil kaynağı getirmek varsayılan adımdır
 
-Referans dosyalarındaki bilgiler ikincil kaynaklara dayanan özetlerdir ve bazı satırlar
-**"teyit gerekir"** notu taşır. Tam/birebir orijinal ifade gerektiğinde, ya da bir satır "teyit
-gerekir" ile işaretliyse, yerel özeti nihai yanıt olarak sunmak yerine WebFetch/WebSearch ile
-ilgili DOI veya URL üzerinden birincil kaynağı yeniden getirip doğrulayın.
+Referans dosyalarındaki bilgiler ikincil kaynaklara dayanan özetlerdir. **Şu anki durumda
+`embriyo-oosit-derecelendirme.md` dosyasındaki HER satırın `Durum` sütunu ve `lab-kpi.md`
+dosyasındaki HER competency/benchmark hücresi "teyit gerekir" notu taşır** — bu "bazı satırlar"
+değil, tamamıdır; `lab-kpi.md` şu an hiçbir birincil kaynaktan doğrulanmış sayısal
+competency/benchmark değeri içermez.
+
+Bu nedenle, bir grading kriteri veya bir KPI/competency/benchmark değeri sorulduğunda, yerel
+özeti doğrudan nihai yanıt olarak sunmak yerine **varsayılan olarak** (yalnızca satır "teyit
+gerekir" ile işaretliyse uygulanacak koşullu bir adım değil) WebFetch/WebSearch ile ilgili
+DOI veya URL üzerinden birincil kaynağı getirip doğrulayın. Öncelikle denenecek açık erişimli
+kopyalar:
+
+- **2025 güncellemesi:** PMC'deki açık erişimli kopya — pmc.ncbi.nlm.nih.gov/articles/PMC12127515/
+- **2017 Viyana Konsensusu:** eshre.eu üzerindeki açık erişimli PDF —
+  eshre.eu/-/media/sitecore-files/SIGs/Safety-and-quality/The-Vienna-consenus_Lab-KPI.pdf
+
+Tam/birebir orijinal ifade gerektiğinde de aynı adım (birincil kaynağı getirme) uygulanır.

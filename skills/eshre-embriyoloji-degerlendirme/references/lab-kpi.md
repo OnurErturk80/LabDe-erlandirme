@@ -5,7 +5,7 @@ performance indicator / anahtar performans göstergesi) seçimi ve kıyaslama (b
 amacıyla kullanılan iki konsensus belgesinin gösterge listelerini özetler. Atıf bilgileri
 `kaynaklar.md` dosyasındaki girişlerle tutarlıdır.
 
-### Araştırma yöntemi ve sınırlamalar
+## Araştırma yöntemi ve sınırlamalar
 
 Bu oturumda kurumsal ağ proxy kısıtlaması nedeniyle hem 2012 kaynağının birincil barındığı
 `sciencedirect.com` / `rbmojournal.com` hem de 2017 kaynağının açık erişimli barındığı
@@ -13,8 +13,12 @@ Bu oturumda kurumsal ağ proxy kısıtlaması nedeniyle hem 2012 kaynağının b
 WebFetch erişimi engellenmiştir (DNS çözümlemesi başarısız oldu). Bu nedenle aşağıdaki
 tablolar WebSearch araştırma sonuçlarına dayanmaktadır. Her iki belge için de gösterge
 **sayıları ve kategorileri** (2012: 14 KPI; 2017: 12 KPI + 5 PI + 2 RI = 19 gösterge) birden
-fazla bağımsız arama sonucuyla tutarlı şekilde doğrulanmıştır ve bu nedenle doğrulanmış olgu
-olarak işaretlenmiştir. Ancak bireysel gösterge adlarının kesin ifadesi ve özellikle sayısal
+fazla bağımsız arama sonucuyla tutarlı şekilde aktarılmıştır; ancak
+`embriyo-oosit-derecelendirme.md` dosyasının kendi kuralıyla tutarlı olarak, bu dosyada da
+**"teyit gerekir" dışında bir ara güven kademesi (ör. "doğrulanmış olgu") kullanılmamaktadır**
+— birden fazla bağımsız ikincil kaynağın aynı rakamda uzlaşması, birincil metinle
+karşılaştırılamayan bir iddiayı doğrulanmış olguya çevirmez. Bu nedenle gösterge sayıları ve
+kategori dağılımı da aşağıda **teyit gerekir** olarak işaretlenir. Ayrıca bireysel gösterge adlarının kesin ifadesi ve özellikle sayısal
 competency/benchmark değerleri, farklı ikincil kaynaklarda (gazete/haber özetleri, kısmi PDF
 alıntıları) birbiriyle çelişen rakamlarla aktarılmıştır (ör. blastosist gelişim oranı için
 bazı kaynaklar %30/%40, bazıları %40/%50, bazıları %40/%60 competency/benchmark bildirmiştir).
@@ -26,9 +30,10 @@ competency/benchmark sütunlarında "teyit gerekir" taşır.
 
 ## Kriyoprezervasyon KPI (2012)
 
-Alpha Scientists in Reproductive Medicine / ESHRE SIG Embryology, oosit ve embriyo
-kriyoprezervasyonu (yavaş dondurma ve vitrifikasyon) için toplam **14 KPI** tanımlamıştır;
-her biri için minimum yeterlilik (competency) ve hedef (benchmark) değeri önerilmiştir. Bu
+Alpha Scientists in Reproductive Medicine / ESHRE SIG Embryology'nin oosit ve embriyo
+kriyoprezervasyonu (yavaş dondurma ve vitrifikasyon) için toplam **14 KPI** tanımladığı,
+her biri için minimum yeterlilik (competency) ve hedef (benchmark) değeri önerdiği ikincil
+kaynaklarda aktarılmaktadır (**teyit gerekir** — birincil metinle doğrulanamadı). Bu
 belge vitrifikasyon ile yavaş dondurma arasında bir yöntem tercihi belirtmez.
 
 | Gösterge | Competency | Benchmark | Kaynak |
@@ -48,14 +53,23 @@ bir "teyit gerekir" grubu olarak toplar. Kesin liste ve değerler için DOI
 
 ## Laboratuvar KPI (Viyana, 2017)
 
-ESHRE SIG Embryology / Alpha Scientists in Reproductive Medicine, "taze" (fresh) IVF/ICSI
-siklusları için toplam **19 gösterge** tanımlamıştır: 12 KPI, 5 Performans Göstergesi (PI) ve
-2 Referans Göstergesi (RI). Belgenin ana sonucu, her laboratuvarın kendi koşullarına uygun bir
+ESHRE SIG Embryology / Alpha Scientists in Reproductive Medicine'ın, "taze" (fresh) IVF/ICSI
+siklusları için toplam **19 gösterge** (12 KPI, 5 Performans Göstergesi [PI] ve 2 Referans
+Göstergesi [RI]) tanımladığı ikincil kaynaklarda aktarılmaktadır (**teyit gerekir** — birincil
+metinle doğrulanamadı). Belgenin ana sonucu, her laboratuvarın kendi koşullarına uygun bir
 alt kümeyi seçmesi gerektiğidir — sabit bir liste dayatılmamaktadır.
+
+**Kategori düzeltmesi (teyit gerekir):** Bu dosyanın önceki sürümü, aşağıdaki ilk satırı "MII
+oosit olgunluk oranı (KPI)" olarak etiketlemişti. Ancak çapraz WebSearch sonuçları (ör. ART lab
+performans göstergeleri özetleyen bir PMC tablosu), 2017 Viyana Konsensusu'nda "ICSI'de MII
+oosit oranı"nın KPI değil, belgenin **2 Referans Göstergesinden (RI)** biri olduğunu; diğer
+RI'nin oosit toplanma (recovery) oranı olduğunu aktarmaktadır. Bu nedenle aşağıdaki satırın
+kategori etiketi KPI yerine **RI olabilir** şeklinde düzeltilmiş ve yine de **teyit gerekir**
+olarak işaretlenmiştir, çünkü bu bilgi de birincil metinle doğrudan karşılaştırılmamıştır.
 
 | Gösterge | Competency | Benchmark | Kaynak |
 |---|---|---|---|
-| MII oosit olgunluk oranı (KPI) | teyit gerekir | teyit gerekir | 2017 (Human Reproduction Open, hox011, DOI 10.1093/hropen/hox011) |
+| MII oosit olgunluk oranı (ICSI'de) — kategori: **RI olabilir, KPI değil** (teyit gerekir) | teyit gerekir | teyit gerekir | 2017 (Human Reproduction Open, hox011, DOI 10.1093/hropen/hox011) |
 | ICSI normal fertilizasyon oranı (KPI) | teyit gerekir | teyit gerekir | 2017 (Human Reproduction Open, hox011, DOI 10.1093/hropen/hox011) |
 | IVF normal fertilizasyon oranı (KPI) | teyit gerekir | teyit gerekir | 2017 (Human Reproduction Open, hox011, DOI 10.1093/hropen/hox011) |
 | Fertilizasyon başarısızlığı (total failed fertilization) oranı — IVF (KPI) | teyit gerekir | teyit gerekir | 2017 (Human Reproduction Open, hox011, DOI 10.1093/hropen/hox011) |
