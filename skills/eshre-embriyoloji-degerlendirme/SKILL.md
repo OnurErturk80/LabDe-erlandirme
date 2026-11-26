@@ -1,6 +1,6 @@
 ---
 name: eshre-embriyoloji-degerlendirme
-description: Use when answering questions about embryo, oocyte or blastocyst grading criteria (Gardner sistemi, fragmantasyon, ICM/TE, PN skorlama), comparing or benchmarking ART/IVF laboratory KPIs (cryopreservation competency/benchmark categories — this skill holds no confirmed numeric values; they must be fetched from the primary source, Vienna consensus lab performance indicators), or when a request asks to cite ESHRE/Alpha consensus reports (Istanbul 2011/2025, cryopreservation KPI 2012, Vienna lab KPI 2017, ESHRE Atlas) with correct bibliographic attribution.
+description: Use when answering questions about embryo, oocyte or blastocyst grading criteria (Gardner sistemi, fragmantasyon, ICM/TE, PN skorlama), comparing or benchmarking ART/IVF laboratory KPIs (cryopreservation competency/benchmark categories — this skill holds no confirmed numeric values; they must be fetched from the primary source, Vienna consensus lab performance indicators), when a request asks to cite ESHRE/Alpha consensus reports (Istanbul 2011/2025, cryopreservation KPI 2012, Vienna lab KPI 2017, ESHRE Atlas) with correct bibliographic attribution, or when an embryo/oocyte photo is given alongside a short code (a bare day number, "çözme" + day + score, "et", "3-5", "pn", or an uncoded oocyte photo) asking for visual grading, a transfer/freeze or ICSI recommendation, or a fertilization/PN check.
 ---
 
 # ESHRE Embriyoloji / Laboratuvar Değerlendirme Konsensusları
@@ -28,6 +28,16 @@ bakın. Özetle:
 | Oosit, zigot, bölünme evresi veya blastosist derecelendirme kriterleri; grading vs. ranking | `references/embriyo-oosit-derecelendirme.md` |
 | Laboratuvar KPI seçimi/kıyaslaması: kriyoprezervasyon (2012) veya Viyana lab KPI (2017) | `references/lab-kpi.md` |
 | Bibliyografik bilgi, DOI, erişim durumu, atıf formatı | `references/kaynaklar.md` |
+| Foto + kısa kod (gün, `çözme`, `et`, `3-5`, oosit fotosu, `pn`) ile görsel değerlendirme | `references/foto-degerlendirme-protokolu.md` |
+
+## Fotoğraf + kısa kod
+
+Bir embriyo/oosit fotoğrafının yanına kısa bir kod yazıldığında (ör. `5`, `çözme 5 4AA`, `5 et`,
+`3-5`, `pn`, veya kodsuz bir oosit fotosu), tam davranış tanımı için
+`references/foto-degerlendirme-protokolu.md` dosyasına bakın. Bu dosyadaki üretilen her
+transfer/dondurma/ICSI/devam önerisi, protokol dosyasında tanımlanan zorunlu karar-destek
+uyarısını taşır ve bu değerlendirmenin bir tanı cihazı değil, genel görsel analiz olduğunu
+hatırlatır.
 
 ## Uyulması zorunlu iki kural
 
