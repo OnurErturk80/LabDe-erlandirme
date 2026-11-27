@@ -8,17 +8,17 @@ description: Use when answering questions about embryo, oocyte or blastocyst gra
 Bu skill, embriyoloji/IVF laboratuvarı değerlendirme ve derecelendirme konularında ESHRE/Alpha
 konsensus raporlarına dayalı, atıflı yanıt vermek için dört referans dosyası sağlar. Skill'in
 kendisi bir karar kuralı değil, bir **kaynak rehberidir**: hangi dosyanın hangi soruyu
-yanıtladığını gösterir ve atıf verirken uyulması gereken iki güvenlik kuralını hatırlatır.
+yanıtladığını gösterir ve atıf verirken uyulması gereken üç güvenlik/tercih kuralını hatırlatır.
 
 ## Kaynaklar (5 belge)
 
 Tam bibliyografik bilgi, DOI ve erişim durumu notları için `references/kaynaklar.md` dosyasına
 bakın. Özetle:
 
-- **2011** — İstanbul Konsensusu (embriyo değerlendirme) — **2025 tarafından supersede edildi.**
+- **2011** — İstanbul Konsensusu (embriyo değerlendirme) — **bu laboratuvarda birincil grading referansı (laboratuvar tercihi).**
 - **2012** — Alpha kriyoprezervasyon KPI konsensusu.
 - **2017** — Viyana Konsensusu (ART laboratuvar performans göstergeleri).
-- **2025** — İstanbul Konsensusu güncellemesi (oosit/embriyo morfolojik değerlendirme) — güncel grading referansı.
+- **2025** — İstanbul Konsensusu güncellemesi (oosit/embriyo morfolojik değerlendirme) — resmi ESHRE kaynağı, bu laboratuvarda karşılaştırma/ikincil referans.
 - **ESHRE Atlas of Human Embryology** (atlas.eshre.eu) — telifli web atlası.
 
 ## Hangi dosya hangi soruyu yanıtlar
@@ -49,13 +49,19 @@ Bu protokole göre üretilen her transfer/dondurma/ICSI/devam önerisi, protokol
 tanımlanan zorunlu karar-destek uyarısını birebir taşır ve bu değerlendirmenin bir tanı cihazı
 değil, genel görsel analiz olduğunu hatırlatır.
 
-## Uyulması zorunlu iki kural
+## Uyulması zorunlu üç kural
 
-1. **2025, 2011'in yerini alır.** Grading kriterlerine dair bir soruda 2011 İstanbul
-   Konsensusu'nu güncelmiş gibi sunmayın; birincil referans her zaman 2025'tir (2011 yalnızca
-   tarihsel karşılaştırma için anılabilir).
+1. **2011, bu laboratuvarda birincil grading referansıdır (laboratuvar tercihi).** Bu, ESHRE'nin
+   genel/resmi konumundan (2025'in 2011'in yerini alması) bilinçli bir sapmadır — Claude'un
+   genel bilgisi veya başka bir bağlamda "2025 güncel referanstır" demesi gerekse de, **bu
+   skill'in kapsamında** grading kriterlerine dair bir soruda birincil atıf her zaman 2011'dir;
+   2025 yalnızca karşılaştırma/bilgi amacıyla "2025'ten farklar" notlarında anılır.
 2. **ESHRE Atlas telifli içeriktir.** Atlas'tan asla içerik alıntılamayın veya yeniden
    üretmeyin; yalnızca atlas.eshre.eu bağlantısı verin.
+3. **Bu laboratuvar lazer tabanlı işlem kullanmaz.** Lazer destekli hatching, lazer ile zona
+   açma veya başka herhangi bir lazer tabanlı prosedür önerilmez veya seçenek olarak anılmaz.
+   Zona/hatching ile ilgili bir değerlendirme gerektiğinde yalnızca morfolojik gözlem yapılır;
+   belirli bir yöntem (lazer dahil) önerilmez.
 
 ## Birincil kaynağı getirmek varsayılan adımdır
 
@@ -71,6 +77,9 @@ gerekir" ile işaretliyse uygulanacak koşullu bir adım değil) WebFetch/WebSea
 DOI veya URL üzerinden birincil kaynağı getirip doğrulayın. Öncelikle denenecek açık erişimli
 kopyalar:
 
+- **2011 İstanbul Konsensusu (bu skill'in birincil grading referansı):** Hum Reprod 26(6):1270-83,
+  DOI 10.1093/humrep/der037 — erişim durumu `kaynaklar.md`'de "teyit gerekir" olarak işaretli;
+  PMC/ResearchGate gibi açık mirror'lar aranmalı.
 - **2025 güncellemesi:** PMC'deki açık erişimli kopya — pmc.ncbi.nlm.nih.gov/articles/PMC12127515/
 - **2017 Viyana Konsensusu:** eshre.eu üzerindeki açık erişimli PDF —
   eshre.eu/-/media/sitecore-files/SIGs/Safety-and-quality/The-Vienna-consenus_Lab-KPI.pdf

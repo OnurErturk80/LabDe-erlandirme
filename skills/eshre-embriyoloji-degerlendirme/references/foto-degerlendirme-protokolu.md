@@ -39,6 +39,10 @@ açıklamaz, yalnızca kendine özgü ek durumları belirtir.
    değildir — gün numarası tek başına, çözme (tek/iki foto), ET kararı ve 3-5 devam kararı
    senaryolarının hepsinde geçerlidir: uyuşmazlık sessizce görmezden gelinmez, açıkça belirtilir
    ve hangi günün kriterlerinin kullanılacağını netleştirecek bir soru sorulur.
+4. **Lazer tabanlı işlem önerilmez:** Bu laboratuvar lazer tabanlı işlem (ör. lazer destekli
+   hatching, lazer ile zona açma) kullanmaz. Hiçbir senaryoda bu yöntem seçenek olarak anılmaz
+   veya önerilmez; zona/hatching ile ilgili bir gözlem gerektiğinde yalnızca morfolojik durum
+   belirtilir, belirli bir işlem yöntemi önerilmez.
 
 ---
 
@@ -51,9 +55,11 @@ açıklamaz, yalnızca kendine özgü ek durumları belirtir.
 - Gün 5-6 → "Blastosist" tablosu (genişleme evresi, ICM, TE).
 - Gün 1 (zigot/PN) için bu kod kullanılmaz — bkz. "PN (fertilizasyon) kontrolü".
 
-Yanıt, ilgili tablonun kriterlerine atıfla ("2025, Hum Reprod 40(6):989-1035" birincil, "teyit
-gerekir" etiketleri korunarak) yapılan bir skor/derecelendirme içerir. Öneri içermez, yalnızca
-skorlama yapılır.
+Yanıt, ilgili tablonun kriterlerine atıfla ("2011, Hum Reprod 26(6):1270-83" birincil — bu
+laboratuvarın tercihi gereği —, "teyit gerekir" etiketleri korunarak) yapılan bir
+skor/derecelendirme içerir. Blastosist için Gardner notasyonu (ör. `4AA`) kullanılabilir; bkz.
+`embriyo-oosit-derecelendirme.md` "Blastosist" bölümündeki iki-şema notu. Öneri içermez,
+yalnızca skorlama yapılır.
 
 ---
 
