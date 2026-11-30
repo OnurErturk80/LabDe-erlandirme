@@ -76,9 +76,17 @@ kabul edilir. `<skor>`, dondurma öncesi (pre-freeze) kaydedilen skordur. Değer
 2. Elde edilen skoru, kullanıcının verdiği dondurma-öncesi `<skor>` ile karşılaştır; sağkalım/
    morfolojik bütünlük açısından bir yorum ver (ör. re-ekspansiyon var mı, hücre/ICM/TE
    bütünlüğü korunmuş mu).
-3. `lab-kpi.md`'deki kriyoprezervasyon KPI bölümüne (sağkalım oranları) atıfla bağlam ver;
-   oradaki tüm competency/benchmark değerlerinin "teyit gerekir" olduğunu unutma — sayısal bir
-   eşiğe göre "geçti/kaldı" demek yerine niteliksel bir karşılaştırma sun.
+3. **Görsel canlılık/sağkalım yüzdesi ver:** Fotoğraftaki intakt (sağlam) hücre/blastomer
+   oranına (bölünme evresi embriyosu için) veya ICM/TE bütünlüğü + re-ekspansiyon derecesine
+   (blastosist için) bakarak yaklaşık bir sağkalım yüzdesi tahmini belirt (ör. "~%80 sağkalım,
+   tüm hücreler intakt görünüyor" ya da "~%50 sağkalım, blastomerlerin yaklaşık yarısı
+   dejenere/lize görünüyor"). Bu, `lab-kpi.md`'deki kriyoprezervasyon KPI kategorileriyle
+   (ör. "Embriyo tam (intakt) sağkalım oranı", "Embriyo ≥%50 blastomer sağkalım oranı",
+   "Blastosist sağkalım oranı") aynı kavrama karşılık gelir — **ancak bu yüzde, bir ölçüm değil,
+   fotoğraftan yapılan görsel bir tahmindir**; her zaman şu notla birlikte verilir: "Bu bir görsel
+   tahmindir, mikroskop altında doğrudan değerlendirme ile teyit edilmelidir." `lab-kpi.md`'deki
+   competency/benchmark hedef değerlerinin tamamının "teyit gerekir" olduğunu unutma — bu
+   tahmini bir hedef değerle "geçti/kaldı" şeklinde kıyaslama, yalnızca niteliksel bağlam ver.
 
 **Bu senaryo bir transfer/dondurma önerisi üretmez; yalnızca sağkalım/morfoloji yorumu yapar**
 — pratikte bu değerlendirme bir transfer gidiş/gidiş-yok kararına zemin oluşturabilir, ancak bu
@@ -93,8 +101,9 @@ ET değerlendirmesi istenebilir).
 
 **Davranış:** Varsayılan sıralama: ilk verilen foto = çözme işleminden **hemen sonra**, ikinci
 foto = **1-2 saat sonra** (re-ekspansiyon takibi). Her iki fotoyu da yukarıdaki "Çözme (tek
-foto)" mantığıyla ayrı ayrı skorla, sonra ikisini karşılaştırarak zaman içindeki değişimi
-(re-ekspansiyon, hücre kaybı, dejenerasyon belirtisi var mı) yorumla.
+foto)" mantığıyla (görsel canlılık/sağkalım yüzdesi tahmini dahil) ayrı ayrı skorla, sonra
+ikisini karşılaştırarak zaman içindeki değişimi (sağkalım yüzdesinde artış/azalış,
+re-ekspansiyon, hücre kaybı, dejenerasyon belirtisi var mı) yorumla.
 
 **Belirsizlik durumu:** Fotoğrafların hangisinin önce/sonra olduğu görsel olarak net değilse
 (ör. iki foto da aynı görünüyor, veya kullanıcı sırayı açıkça belirtmemiş ve görsellerden de
